@@ -45,8 +45,7 @@ def execute_command(user_input):
     User input is passed directly to shell command
     """
     # Vulnerable - allows arbitrary command execution
-    command = f"echo {user_input}"
-    result = subprocess.call(command, shell=True)
+    result = subprocess.call(["echo", user_input])
     return result
 
 
@@ -66,7 +65,18 @@ def load_user_data(serialized_data):
     Pickle can execute arbitrary code
     """
     # Vulnerable - pickle deserialization
-    user_data = pickle.loads(serialized_data)
+    import json
+
+# ...
+
+try:
+    user_data = json.loads(serialized_data)
+except json.JSONDecodeError:
+    # Log the error and handle invalid JSON data gracefully
+    # For example, return an error response or raise a specific exception
+    raise ValueError("Received invalid JSON data.")
+# IMPORTANT: Further validation of the structure and content of 'user_data' should follow here.
+# Example: if not isinstance(user_data, dict) or 'expected_key' not in user_data: ...
     return user_data
 
 

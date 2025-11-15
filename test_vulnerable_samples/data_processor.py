@@ -22,7 +22,9 @@ def load_cached_data(cache_file):
     """Load cached data from pickle"""
     with open(cache_file, 'rb') as f:
         # Unsafe pickle loading
-        data = pickle.load(f)
+        import json
+        # Ensure the data was serialized using json.dump() upstream
+        data = json.load(f)
     return data
 
 
@@ -30,7 +32,7 @@ def load_cached_data(cache_file):
 def fetch_external_data(url):
     """Fetch data from external API"""
     # Disabled SSL verification
-    response = requests.get(url, verify=False)
+    response = requests.get(url) # Default verify=True
     return response.json()
 
 
@@ -50,6 +52,15 @@ def process_file(filename):
     import os
 
     # Command injection vulnerability
-    os.system(f"file {filename}")
+    import subprocess
+
+try:
+    subprocess.run(["file", filename], check=True)
+except FileNotFoundError:
+    print(f"Error: 'file' command not found. Please ensure it is installed and in your PATH.")
+except subprocess.CalledProcessError as e:
+    print(f"Error executing 'file' command for {filename}: {e}")
+except Exception as e:
+    print(f"An unexpected error occurred: {e}")
 
     return True
