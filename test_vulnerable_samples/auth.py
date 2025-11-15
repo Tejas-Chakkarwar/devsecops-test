@@ -56,5 +56,7 @@ def validate_admin(user_role):
 def execute_plugin(plugin_code):
     """Execute plugin code dynamically"""
     # Extremely dangerous - arbitrary code execution
-    result = eval(plugin_code)
+    import ast
+# ...
+    result = ast.literal_eval(plugin_code)
     return result

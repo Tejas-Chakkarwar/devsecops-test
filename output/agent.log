@@ -1,0 +1,357 @@
+2025-11-15 13:30:47,162 - src.llm.client - INFO - Gemini model initialized: gemini-2.5-flash
+2025-11-15 13:30:47,163 - src.llm.client - INFO - LLM Client initialized with provider: gemini
+2025-11-15 13:30:47,492 - src.observability.galileo_observer - INFO - ✓ Galileo Observer initialized successfully
+2025-11-15 13:30:47,492 - src.integrations.galileo_showcase - INFO - ✓ Galileo observability enabled
+2025-11-15 13:30:47,507 - src.agent - INFO - DevSecOps Agent initialized with gemini (auto_fix=True, auto_pr=True)
+2025-11-15 13:30:47,545 - src.observability.galileo_observer - INFO - Started Galileo workflow: DevSecOps-Security-Analysis-20251115-133047
+2025-11-15 13:30:47,843 - src.monitors.github_monitor - INFO - Connected to repository: Tejas-Chakkarwar/devsecops-test
+2025-11-15 13:30:48,238 - src.monitors.github_monitor - INFO - GitHub API rate limit: 4953/5000
+2025-11-15 13:30:49,156 - src.monitors.github_monitor - INFO - Retrieved 5 changed files from commit e7a1335
+2025-11-15 13:30:49,601 - src.monitors.github_monitor - INFO - Retrieved 5 changed files from commit e7a1335
+2025-11-15 13:30:50,037 - src.monitors.github_monitor - INFO - Retrieved Python file: test_vulnerable_samples/auth.py
+2025-11-15 13:30:50,442 - src.monitors.github_monitor - INFO - Retrieved Python file: test_vulnerable_samples/data_processor.py
+2025-11-15 13:30:50,852 - src.monitors.github_monitor - INFO - Retrieved Python file: test_vulnerable_samples/vulnerable_app.py
+2025-11-15 13:30:51,023 - src.analyzers.bandit_analyzer - INFO - Bandit found 7 issue(s) in test_vulnerable_samples/auth.py
+2025-11-15 13:30:51,123 - src.analyzers.bandit_analyzer - INFO - Bandit found 8 issue(s) in test_vulnerable_samples/data_processor.py
+2025-11-15 13:30:51,217 - src.analyzers.bandit_analyzer - INFO - Bandit found 10 issue(s) in test_vulnerable_samples/vulnerable_app.py
+2025-11-15 13:30:51,225 - src.research.web_researcher - INFO - Researching vulnerability 1/5
+2025-11-15 13:30:51,226 - src.research.web_researcher - INFO - Researching HASHLIB_NEW_INSECURE_FUNCTIONS (CWE: CWE-327, Test: B324)
+2025-11-15 13:30:53,053 - src.research.web_researcher - INFO - Researching vulnerability 2/5
+2025-11-15 13:30:53,054 - src.research.web_researcher - INFO - Researching REQUEST_WITH_NO_CERT_VALIDATION (CWE: CWE-295, Test: B501)
+2025-11-15 13:30:54,980 - src.research.web_researcher - INFO - Researching vulnerability 3/5
+2025-11-15 13:30:54,981 - src.research.web_researcher - INFO - Researching START_PROCESS_WITH_A_SHELL (CWE: CWE-78, Test: B605)
+2025-11-15 13:30:56,112 - src.research.web_researcher - INFO - Researching vulnerability 4/5
+2025-11-15 13:30:56,113 - src.research.web_researcher - INFO - Researching SHELL_INJECTION (CWE: CWE-78, Test: B602)
+2025-11-15 13:30:57,093 - src.research.web_researcher - INFO - Researching vulnerability 5/5
+2025-11-15 13:30:57,094 - src.research.web_researcher - INFO - Researching EVAL (CWE: CWE-95, Test: B307)
+2025-11-15 13:30:58,443 - src.research.web_researcher - INFO - Completed research for 5 vulnerabilities
+2025-11-15 13:30:58,447 - src.recommendations.recommendation_generator - INFO - Generating recommendation 1/25
+2025-11-15 13:31:08,509 - src.llm.client - INFO - LLM call #1 completed in 10.06s
+2025-11-15 13:31:08,512 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-1
+2025-11-15 13:31:08,512 - src.recommendations.recommendation_generator - INFO - Generating recommendation 2/25
+2025-11-15 13:31:18,077 - src.llm.client - INFO - LLM call #2 completed in 9.56s
+2025-11-15 13:31:18,077 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-2
+2025-11-15 13:31:18,078 - src.recommendations.recommendation_generator - INFO - Generating recommendation 3/25
+2025-11-15 13:31:27,070 - src.llm.client - INFO - LLM call #3 completed in 8.99s
+2025-11-15 13:31:27,074 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-3
+2025-11-15 13:31:27,074 - src.recommendations.recommendation_generator - INFO - Generating recommendation 4/25
+2025-11-15 13:31:33,882 - src.llm.client - INFO - LLM call #4 completed in 6.81s
+2025-11-15 13:31:33,883 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-4
+2025-11-15 13:31:33,884 - src.recommendations.recommendation_generator - INFO - Generating recommendation 5/25
+2025-11-15 13:31:41,359 - src.llm.client - INFO - LLM call #5 completed in 7.48s
+2025-11-15 13:31:41,360 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-5
+2025-11-15 13:31:41,360 - src.recommendations.recommendation_generator - INFO - Generating recommendation 6/25
+2025-11-15 13:31:46,087 - src.llm.client - INFO - LLM call #6 completed in 4.73s
+2025-11-15 13:31:46,088 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-6
+2025-11-15 13:31:46,088 - src.recommendations.recommendation_generator - INFO - Generating recommendation 7/25
+2025-11-15 13:31:55,835 - src.llm.client - INFO - LLM call #7 completed in 9.75s
+2025-11-15 13:31:55,837 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-7
+2025-11-15 13:31:55,837 - src.recommendations.recommendation_generator - INFO - Generating recommendation 8/25
+2025-11-15 13:32:06,640 - src.llm.client - INFO - LLM call #8 completed in 10.80s
+2025-11-15 13:32:06,641 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-1
+2025-11-15 13:32:06,641 - src.recommendations.recommendation_generator - INFO - Generating recommendation 9/25
+2025-11-15 13:32:11,836 - src.llm.client - INFO - LLM call #9 completed in 5.19s
+2025-11-15 13:32:11,836 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-2
+2025-11-15 13:32:11,836 - src.recommendations.recommendation_generator - INFO - Generating recommendation 10/25
+2025-11-15 13:32:21,478 - src.llm.client - INFO - LLM call #10 completed in 9.64s
+2025-11-15 13:32:21,478 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-3
+2025-11-15 13:32:21,478 - src.recommendations.recommendation_generator - INFO - Generating recommendation 11/25
+2025-11-15 13:32:30,921 - src.llm.client - INFO - LLM call #11 completed in 9.44s
+2025-11-15 13:32:30,923 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-4
+2025-11-15 13:32:30,924 - src.recommendations.recommendation_generator - INFO - Generating recommendation 12/25
+2025-11-15 13:32:39,826 - src.llm.client - INFO - LLM call #12 completed in 8.90s
+2025-11-15 13:32:39,827 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-5
+2025-11-15 13:32:39,828 - src.recommendations.recommendation_generator - INFO - Generating recommendation 13/25
+2025-11-15 13:32:47,658 - src.llm.client - INFO - LLM call #13 completed in 7.83s
+2025-11-15 13:32:47,659 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-6
+2025-11-15 13:32:47,659 - src.recommendations.recommendation_generator - INFO - Generating recommendation 14/25
+2025-11-15 13:32:58,548 - src.llm.client - INFO - LLM call #14 completed in 10.89s
+2025-11-15 13:32:58,551 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-7
+2025-11-15 13:32:58,551 - src.recommendations.recommendation_generator - INFO - Generating recommendation 15/25
+2025-11-15 13:33:08,517 - src.llm.client - INFO - LLM call #15 completed in 9.96s
+2025-11-15 13:33:08,517 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-8
+2025-11-15 13:33:08,518 - src.recommendations.recommendation_generator - INFO - Generating recommendation 16/25
+2025-11-15 13:33:19,472 - src.llm.client - INFO - LLM call #16 completed in 10.95s
+2025-11-15 13:33:19,472 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-1
+2025-11-15 13:33:19,473 - src.recommendations.recommendation_generator - INFO - Generating recommendation 17/25
+2025-11-15 13:33:31,553 - src.llm.client - ERROR - LLM generation failed: Invalid operation: The `response.text` quick accessor requires the response to contain a valid `Part`, but none were returned. The candidate's [finish_reason](https://ai.google.dev/api/generate-content#finishreason) is 2.
+2025-11-15 13:33:31,570 - src.llm.client - INFO - LLM call #17 completed in 12.10s
+2025-11-15 13:33:31,573 - src.recommendations.recommendation_generator - ERROR - Failed to generate recommendation: Invalid operation: The `response.text` quick accessor requires the response to contain a valid `Part`, but none were returned. The candidate's [finish_reason](https://ai.google.dev/api/generate-content#finishreason) is 2.
+2025-11-15 13:33:31,578 - src.recommendations.recommendation_generator - INFO - Generating recommendation 18/25
+2025-11-15 13:33:40,498 - src.llm.client - INFO - LLM call #18 completed in 8.92s
+2025-11-15 13:33:40,499 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-3
+2025-11-15 13:33:40,499 - src.recommendations.recommendation_generator - INFO - Generating recommendation 19/25
+2025-11-15 13:33:46,790 - src.llm.client - INFO - LLM call #19 completed in 6.29s
+2025-11-15 13:33:46,790 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-4
+2025-11-15 13:33:46,790 - src.recommendations.recommendation_generator - INFO - Generating recommendation 20/25
+2025-11-15 13:33:53,758 - src.llm.client - INFO - LLM call #20 completed in 6.97s
+2025-11-15 13:33:53,759 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-5
+2025-11-15 13:33:53,759 - src.recommendations.recommendation_generator - INFO - Generating recommendation 21/25
+2025-11-15 13:34:00,583 - src.llm.client - INFO - LLM call #21 completed in 6.82s
+2025-11-15 13:34:00,583 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-6
+2025-11-15 13:34:00,583 - src.recommendations.recommendation_generator - INFO - Generating recommendation 22/25
+2025-11-15 13:34:09,223 - src.llm.client - INFO - LLM call #22 completed in 8.64s
+2025-11-15 13:34:09,226 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-7
+2025-11-15 13:34:09,226 - src.recommendations.recommendation_generator - INFO - Generating recommendation 23/25
+2025-11-15 13:34:18,950 - src.llm.client - INFO - LLM call #23 completed in 9.72s
+2025-11-15 13:34:18,951 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-8
+2025-11-15 13:34:18,951 - src.recommendations.recommendation_generator - INFO - Generating recommendation 24/25
+2025-11-15 13:34:28,915 - src.llm.client - INFO - LLM call #24 completed in 9.96s
+2025-11-15 13:34:28,917 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-9
+2025-11-15 13:34:28,917 - src.recommendations.recommendation_generator - INFO - Generating recommendation 25/25
+2025-11-15 13:34:39,129 - src.llm.client - ERROR - LLM generation failed: Invalid operation: The `response.text` quick accessor requires the response to contain a valid `Part`, but none were returned. The candidate's [finish_reason](https://ai.google.dev/api/generate-content#finishreason) is 2.
+2025-11-15 13:34:39,143 - src.llm.client - INFO - LLM call #25 completed in 10.23s
+2025-11-15 13:34:39,144 - src.recommendations.recommendation_generator - ERROR - Failed to generate recommendation: Invalid operation: The `response.text` quick accessor requires the response to contain a valid `Part`, but none were returned. The candidate's [finish_reason](https://ai.google.dev/api/generate-content#finishreason) is 2.
+2025-11-15 13:34:39,150 - src.recommendations.recommendation_generator - INFO - Generated 25 recommendations
+2025-11-15 13:34:39,173 - src.fixers.auto_fixer - INFO - Applying fixes for 13/25 recommendations
+2025-11-15 13:34:39,173 - src.fixers.auto_fixer - INFO - Processing 3 fix(es) for test_vulnerable_samples/auth.py
+2025-11-15 13:34:39,175 - src.fixers.auto_fixer - INFO - Processing 6 fix(es) for test_vulnerable_samples/data_processor.py
+2025-11-15 13:34:39,177 - src.fixers.auto_fixer - ERROR - Syntax validation failed: unexpected indent (<unknown>, line 41)
+2025-11-15 13:34:39,181 - src.fixers.auto_fixer - ERROR - Syntax validation failed for test_vulnerable_samples/data_processor.py, restored backup
+2025-11-15 13:34:39,184 - src.fixers.auto_fixer - INFO - Processing 4 fix(es) for test_vulnerable_samples/vulnerable_app.py
+2025-11-15 13:34:39,186 - src.fixers.auto_fixer - INFO - Successfully applied 1 fix(es) to test_vulnerable_samples/vulnerable_app.py
+2025-11-15 13:34:39,186 - src.fixers.auto_fixer - INFO - Fix application complete: 1 successful, 4 failed, 8 skipped
+2025-11-15 13:34:39,219 - src.observability.galileo_observer - ERROR - Failed to end Galileo workflow: [Errno 8] nodename nor servname provided, or not known
+2025-11-15 13:51:38,151 - src.llm.client - INFO - Gemini model initialized: gemini-2.5-flash
+2025-11-15 13:51:38,151 - src.llm.client - INFO - LLM Client initialized with provider: gemini
+2025-11-15 13:51:38,460 - src.observability.galileo_observer - INFO - ✓ Galileo Observer initialized successfully
+2025-11-15 13:51:38,460 - src.integrations.galileo_showcase - INFO - ✓ Galileo observability enabled
+2025-11-15 13:51:38,476 - src.agent - INFO - DevSecOps Agent initialized with gemini (auto_fix=True, auto_pr=True)
+2025-11-15 13:51:38,533 - src.observability.galileo_observer - INFO - Started Galileo workflow: DevSecOps-Security-Analysis-20251115-135138
+2025-11-15 13:51:38,803 - src.monitors.github_monitor - INFO - Connected to repository: Tejas-Chakkarwar/devsecops-test
+2025-11-15 13:51:39,206 - src.monitors.github_monitor - INFO - GitHub API rate limit: 4894/5000
+2025-11-15 13:51:40,361 - src.monitors.github_monitor - INFO - Retrieved 5 changed files from commit e7a1335
+2025-11-15 13:51:40,809 - src.monitors.github_monitor - INFO - Retrieved 5 changed files from commit e7a1335
+2025-11-15 13:51:41,258 - src.monitors.github_monitor - INFO - Retrieved Python file: test_vulnerable_samples/auth.py
+2025-11-15 13:51:41,687 - src.monitors.github_monitor - INFO - Retrieved Python file: test_vulnerable_samples/data_processor.py
+2025-11-15 13:51:42,128 - src.monitors.github_monitor - INFO - Retrieved Python file: test_vulnerable_samples/vulnerable_app.py
+2025-11-15 13:51:42,293 - src.analyzers.bandit_analyzer - INFO - Bandit found 7 issue(s) in test_vulnerable_samples/auth.py
+2025-11-15 13:51:42,380 - src.analyzers.bandit_analyzer - INFO - Bandit found 8 issue(s) in test_vulnerable_samples/data_processor.py
+2025-11-15 13:51:42,465 - src.analyzers.bandit_analyzer - INFO - Bandit found 10 issue(s) in test_vulnerable_samples/vulnerable_app.py
+2025-11-15 13:51:42,473 - src.research.web_researcher - INFO - Researching vulnerability 1/5
+2025-11-15 13:51:42,473 - src.research.web_researcher - INFO - Researching HASHLIB_NEW_INSECURE_FUNCTIONS (CWE: CWE-327, Test: B324)
+2025-11-15 13:51:44,247 - src.research.web_researcher - INFO - Researching vulnerability 2/5
+2025-11-15 13:51:44,248 - src.research.web_researcher - INFO - Researching REQUEST_WITH_NO_CERT_VALIDATION (CWE: CWE-295, Test: B501)
+2025-11-15 13:51:46,180 - src.research.web_researcher - INFO - Researching vulnerability 3/5
+2025-11-15 13:51:46,180 - src.research.web_researcher - INFO - Researching START_PROCESS_WITH_A_SHELL (CWE: CWE-78, Test: B605)
+2025-11-15 13:51:47,371 - src.research.web_researcher - INFO - Researching vulnerability 4/5
+2025-11-15 13:51:47,371 - src.research.web_researcher - INFO - Researching SHELL_INJECTION (CWE: CWE-78, Test: B602)
+2025-11-15 13:51:48,369 - src.research.web_researcher - INFO - Researching vulnerability 5/5
+2025-11-15 13:51:48,369 - src.research.web_researcher - INFO - Researching EVAL (CWE: CWE-95, Test: B307)
+2025-11-15 13:51:49,712 - src.research.web_researcher - INFO - Completed research for 5 vulnerabilities
+2025-11-15 13:51:49,719 - src.recommendations.recommendation_generator - INFO - Generating recommendation 1/25
+2025-11-15 13:52:00,385 - src.llm.client - INFO - LLM call #1 completed in 10.67s
+2025-11-15 13:52:00,386 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-1
+2025-11-15 13:52:00,386 - src.recommendations.recommendation_generator - INFO - Generating recommendation 2/25
+2025-11-15 13:52:10,280 - src.llm.client - INFO - LLM call #2 completed in 9.89s
+2025-11-15 13:52:10,283 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-2
+2025-11-15 13:52:10,283 - src.recommendations.recommendation_generator - INFO - Generating recommendation 3/25
+2025-11-15 13:52:20,226 - src.llm.client - INFO - LLM call #3 completed in 9.94s
+2025-11-15 13:52:20,227 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-3
+2025-11-15 13:52:20,228 - src.recommendations.recommendation_generator - INFO - Generating recommendation 4/25
+2025-11-15 13:52:26,647 - src.llm.client - INFO - LLM call #4 completed in 6.42s
+2025-11-15 13:52:26,647 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-4
+2025-11-15 13:52:26,648 - src.recommendations.recommendation_generator - INFO - Generating recommendation 5/25
+2025-11-15 13:52:32,381 - src.llm.client - INFO - LLM call #5 completed in 5.73s
+2025-11-15 13:52:32,383 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-5
+2025-11-15 13:52:32,383 - src.recommendations.recommendation_generator - INFO - Generating recommendation 6/25
+2025-11-15 13:52:38,408 - src.llm.client - INFO - LLM call #6 completed in 6.02s
+2025-11-15 13:52:38,408 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-6
+2025-11-15 13:52:38,409 - src.recommendations.recommendation_generator - INFO - Generating recommendation 7/25
+2025-11-15 13:52:48,778 - src.llm.client - INFO - LLM call #7 completed in 10.37s
+2025-11-15 13:52:48,783 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-7
+2025-11-15 13:52:48,783 - src.recommendations.recommendation_generator - INFO - Generating recommendation 8/25
+2025-11-15 13:52:59,189 - src.llm.client - INFO - LLM call #8 completed in 10.40s
+2025-11-15 13:52:59,190 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-1
+2025-11-15 13:52:59,190 - src.recommendations.recommendation_generator - INFO - Generating recommendation 9/25
+2025-11-15 13:53:03,657 - src.llm.client - INFO - LLM call #9 completed in 4.47s
+2025-11-15 13:53:03,658 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-2
+2025-11-15 13:53:03,658 - src.recommendations.recommendation_generator - INFO - Generating recommendation 10/25
+2025-11-15 13:53:11,396 - src.llm.client - INFO - LLM call #10 completed in 7.74s
+2025-11-15 13:53:11,398 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-3
+2025-11-15 13:53:11,398 - src.recommendations.recommendation_generator - INFO - Generating recommendation 11/25
+2025-11-15 13:53:18,675 - src.llm.client - INFO - LLM call #11 completed in 7.28s
+2025-11-15 13:53:18,676 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-4
+2025-11-15 13:53:18,676 - src.recommendations.recommendation_generator - INFO - Generating recommendation 12/25
+2025-11-15 13:53:24,229 - src.llm.client - INFO - LLM call #12 completed in 5.55s
+2025-11-15 13:53:24,230 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-5
+2025-11-15 13:53:24,230 - src.recommendations.recommendation_generator - INFO - Generating recommendation 13/25
+2025-11-15 13:53:30,035 - src.llm.client - INFO - LLM call #13 completed in 5.80s
+2025-11-15 13:53:30,036 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-6
+2025-11-15 13:53:30,036 - src.recommendations.recommendation_generator - INFO - Generating recommendation 14/25
+2025-11-15 13:53:39,065 - src.llm.client - INFO - LLM call #14 completed in 9.03s
+2025-11-15 13:53:39,067 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-7
+2025-11-15 13:53:39,067 - src.recommendations.recommendation_generator - INFO - Generating recommendation 15/25
+2025-11-15 13:53:46,109 - src.llm.client - INFO - LLM call #15 completed in 7.04s
+2025-11-15 13:53:46,110 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-8
+2025-11-15 13:53:46,110 - src.recommendations.recommendation_generator - INFO - Generating recommendation 16/25
+2025-11-15 13:53:56,761 - src.llm.client - INFO - LLM call #16 completed in 10.65s
+2025-11-15 13:53:56,762 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-1
+2025-11-15 13:53:56,763 - src.recommendations.recommendation_generator - INFO - Generating recommendation 17/25
+2025-11-15 13:54:08,655 - src.llm.client - ERROR - LLM generation failed: Invalid operation: The `response.text` quick accessor requires the response to contain a valid `Part`, but none were returned. The candidate's [finish_reason](https://ai.google.dev/api/generate-content#finishreason) is 2.
+2025-11-15 13:54:08,667 - src.llm.client - INFO - LLM call #17 completed in 11.90s
+2025-11-15 13:54:08,669 - src.recommendations.recommendation_generator - ERROR - Failed to generate recommendation: Invalid operation: The `response.text` quick accessor requires the response to contain a valid `Part`, but none were returned. The candidate's [finish_reason](https://ai.google.dev/api/generate-content#finishreason) is 2.
+2025-11-15 13:54:08,674 - src.recommendations.recommendation_generator - INFO - Generating recommendation 18/25
+2025-11-15 13:54:18,266 - src.llm.client - INFO - LLM call #18 completed in 9.59s
+2025-11-15 13:54:18,267 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-3
+2025-11-15 13:54:18,268 - src.recommendations.recommendation_generator - INFO - Generating recommendation 19/25
+2025-11-15 13:54:26,184 - src.llm.client - INFO - LLM call #19 completed in 7.92s
+2025-11-15 13:54:26,184 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-4
+2025-11-15 13:54:26,184 - src.recommendations.recommendation_generator - INFO - Generating recommendation 20/25
+2025-11-15 13:54:33,009 - src.llm.client - INFO - LLM call #20 completed in 6.82s
+2025-11-15 13:54:33,010 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-5
+2025-11-15 13:54:33,010 - src.recommendations.recommendation_generator - INFO - Generating recommendation 21/25
+2025-11-15 13:54:42,328 - src.llm.client - INFO - LLM call #21 completed in 9.32s
+2025-11-15 13:54:42,329 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-6
+2025-11-15 13:54:42,329 - src.recommendations.recommendation_generator - INFO - Generating recommendation 22/25
+2025-11-15 13:54:52,995 - src.llm.client - ERROR - LLM generation failed: Invalid operation: The `response.text` quick accessor requires the response to contain a valid `Part`, but none were returned. The candidate's [finish_reason](https://ai.google.dev/api/generate-content#finishreason) is 2.
+2025-11-15 13:54:53,007 - src.llm.client - INFO - LLM call #22 completed in 10.68s
+2025-11-15 13:54:53,008 - src.recommendations.recommendation_generator - ERROR - Failed to generate recommendation: Invalid operation: The `response.text` quick accessor requires the response to contain a valid `Part`, but none were returned. The candidate's [finish_reason](https://ai.google.dev/api/generate-content#finishreason) is 2.
+2025-11-15 13:54:53,013 - src.recommendations.recommendation_generator - INFO - Generating recommendation 23/25
+2025-11-15 13:55:03,170 - src.llm.client - INFO - LLM call #23 completed in 10.15s
+2025-11-15 13:55:03,171 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-8
+2025-11-15 13:55:03,171 - src.recommendations.recommendation_generator - INFO - Generating recommendation 24/25
+2025-11-15 13:55:14,171 - src.llm.client - INFO - LLM call #24 completed in 11.00s
+2025-11-15 13:55:14,172 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-9
+2025-11-15 13:55:14,172 - src.recommendations.recommendation_generator - INFO - Generating recommendation 25/25
+2025-11-15 13:55:24,824 - src.llm.client - ERROR - LLM generation failed: Invalid operation: The `response.text` quick accessor requires the response to contain a valid `Part`, but none were returned. The candidate's [finish_reason](https://ai.google.dev/api/generate-content#finishreason) is 2.
+2025-11-15 13:55:24,834 - src.llm.client - INFO - LLM call #25 completed in 10.66s
+2025-11-15 13:55:24,835 - src.recommendations.recommendation_generator - ERROR - Failed to generate recommendation: Invalid operation: The `response.text` quick accessor requires the response to contain a valid `Part`, but none were returned. The candidate's [finish_reason](https://ai.google.dev/api/generate-content#finishreason) is 2.
+2025-11-15 13:55:24,840 - src.recommendations.recommendation_generator - INFO - Generated 25 recommendations
+2025-11-15 13:55:24,856 - src.fixers.auto_fixer - INFO - Applying fixes for 13/25 recommendations
+2025-11-15 13:55:24,856 - src.fixers.auto_fixer - INFO - Processing 3 fix(es) for test_vulnerable_samples/auth.py
+2025-11-15 13:55:24,859 - src.fixers.auto_fixer - INFO - Successfully applied 1 fix(es) to test_vulnerable_samples/auth.py
+2025-11-15 13:55:24,860 - src.fixers.auto_fixer - INFO - Processing 6 fix(es) for test_vulnerable_samples/data_processor.py
+2025-11-15 13:55:24,861 - src.fixers.auto_fixer - INFO - Successfully applied 3 fix(es) to test_vulnerable_samples/data_processor.py
+2025-11-15 13:55:24,861 - src.fixers.auto_fixer - INFO - Processing 4 fix(es) for test_vulnerable_samples/vulnerable_app.py
+2025-11-15 13:55:24,863 - src.fixers.auto_fixer - INFO - Successfully applied 1 fix(es) to test_vulnerable_samples/vulnerable_app.py
+2025-11-15 13:55:24,863 - src.fixers.auto_fixer - INFO - Fix application complete: 5 successful, 0 failed, 8 skipped
+2025-11-15 13:55:24,864 - src.agent - INFO - Apply Fixes - Setting state[fix_results]: {'total_recommendations': 25, 'attempted_fixes': 13, 'successful_fixes': 5, 'failed_fixes': 0, 'skipped_fixes': 8, 'files_modified': ['test_vulnerable_samples/auth.py', 'test_vulnerable_samples/data_processor.py', 'test_vulnerable_samples/vulnerable_app.py'], 'fix_details': [{'vulnerability_id': 'BANDIT-1', 'type': 'HASHLIB_NEW_INSECURE_FUNCTIONS', 'status': 'skipped', 'reason': 'Could not parse code change from recommendation', 'file': 'test_vulnerable_samples/auth.py'}, {'vulnerability_id': 'BANDIT-4', 'type': 'SQL_INJECTION', 'status': 'skipped', 'reason': 'Could not parse code change from recommendation', 'file': 'test_vulnerable_samples/auth.py'}, {'vulnerability_id': 'BANDIT-7', 'type': 'EVAL', 'status': 'applied', 'file': 'test_vulnerable_samples/auth.py'}, {'vulnerability_id': 'BANDIT-2', 'type': 'YAML_LOAD', 'status': 'skipped', 'reason': 'Could not parse code change from recommendation', 'file': 'test_vulnerable_samples/data_processor.py'}, {'vulnerability_id': 'BANDIT-3', 'type': 'PICKLE', 'status': 'applied', 'file': 'test_vulnerable_samples/data_processor.py'}, {'vulnerability_id': 'BANDIT-4', 'type': 'REQUEST_WITH_NO_CERT_VALIDATION', 'status': 'applied', 'file': 'test_vulnerable_samples/data_processor.py'}, {'vulnerability_id': 'BANDIT-5', 'type': 'REQUEST_WITHOUT_TIMEOUT', 'status': 'skipped', 'reason': 'Original code not found in file (may have already been fixed)', 'file': 'test_vulnerable_samples/data_processor.py'}, {'vulnerability_id': 'BANDIT-7', 'type': 'XML_BAD_ETREE', 'status': 'skipped', 'reason': 'Could not parse code change from recommendation', 'file': 'test_vulnerable_samples/data_processor.py'}, {'vulnerability_id': 'BANDIT-8', 'type': 'START_PROCESS_WITH_A_SHELL', 'status': 'applied', 'file': 'test_vulnerable_samples/data_processor.py'}, {'vulnerability_id': 'BANDIT-5', 'type': 'SQL_INJECTION', 'status': 'skipped', 'reason': 'Could not parse code change from recommendation', 'file': 'test_vulnerable_samples/vulnerable_app.py'}, {'vulnerability_id': 'BANDIT-6', 'type': 'SHELL_INJECTION', 'status': 'applied', 'file': 'test_vulnerable_samples/vulnerable_app.py'}, {'vulnerability_id': 'BANDIT-8', 'type': 'PICKLE', 'status': 'skipped', 'reason': 'Could not parse code change from recommendation', 'file': 'test_vulnerable_samples/vulnerable_app.py'}, {'vulnerability_id': 'BANDIT-10', 'type': 'HARDCODED_TMP_DIRECTORY', 'status': 'skipped', 'reason': 'Could not parse code change from recommendation', 'file': 'test_vulnerable_samples/vulnerable_app.py'}]}
+2025-11-15 13:55:24,864 - src.agent - INFO - Apply Fixes - successful_fixes: 5
+2025-11-15 13:55:24,864 - src.agent - INFO - Apply Fixes - files_modified: ['test_vulnerable_samples/auth.py', 'test_vulnerable_samples/data_processor.py', 'test_vulnerable_samples/vulnerable_app.py']
+2025-11-15 13:55:24,865 - src.agent - INFO - PR Creation - successful_fixes: None
+2025-11-15 13:55:24,865 - src.agent - INFO - PR Creation - auto_pr_enabled: True
+2025-11-15 13:55:24,865 - src.agent - INFO - PR Creation - files_modified: None
+2025-11-15 13:55:24,894 - src.observability.galileo_observer - ERROR - Failed to end Galileo workflow: [Errno 8] nodename nor servname provided, or not known
+2025-11-15 13:58:47,468 - src.llm.client - INFO - Gemini model initialized: gemini-2.5-flash
+2025-11-15 13:58:47,469 - src.llm.client - INFO - LLM Client initialized with provider: gemini
+2025-11-15 13:58:47,811 - src.observability.galileo_observer - INFO - ✓ Galileo Observer initialized successfully
+2025-11-15 13:58:47,811 - src.integrations.galileo_showcase - INFO - ✓ Galileo observability enabled
+2025-11-15 13:58:47,827 - src.agent - INFO - DevSecOps Agent initialized with gemini (auto_fix=True, auto_pr=True)
+2025-11-15 13:58:47,827 - src.agent - INFO - Real-time events session: session_1763243927
+2025-11-15 13:58:47,875 - src.observability.galileo_observer - INFO - Started Galileo workflow: DevSecOps-Security-Analysis-20251115-135847
+2025-11-15 13:58:48,158 - src.monitors.github_monitor - INFO - Connected to repository: Tejas-Chakkarwar/devsecops-test
+2025-11-15 13:58:48,560 - src.monitors.github_monitor - INFO - GitHub API rate limit: 4885/5000
+2025-11-15 13:58:49,532 - src.monitors.github_monitor - INFO - Retrieved 5 changed files from commit e7a1335
+2025-11-15 13:58:49,985 - src.monitors.github_monitor - INFO - Retrieved 5 changed files from commit e7a1335
+2025-11-15 13:58:50,387 - src.monitors.github_monitor - INFO - Retrieved Python file: test_vulnerable_samples/auth.py
+2025-11-15 13:58:50,797 - src.monitors.github_monitor - INFO - Retrieved Python file: test_vulnerable_samples/data_processor.py
+2025-11-15 13:58:51,240 - src.monitors.github_monitor - INFO - Retrieved Python file: test_vulnerable_samples/vulnerable_app.py
+2025-11-15 13:58:51,407 - src.analyzers.bandit_analyzer - INFO - Bandit found 7 issue(s) in test_vulnerable_samples/auth.py
+2025-11-15 13:58:51,498 - src.analyzers.bandit_analyzer - INFO - Bandit found 8 issue(s) in test_vulnerable_samples/data_processor.py
+2025-11-15 13:58:51,586 - src.analyzers.bandit_analyzer - INFO - Bandit found 10 issue(s) in test_vulnerable_samples/vulnerable_app.py
+2025-11-15 13:58:51,597 - src.research.web_researcher - INFO - Researching vulnerability 1/5
+2025-11-15 13:58:51,598 - src.research.web_researcher - INFO - Researching HASHLIB_NEW_INSECURE_FUNCTIONS (CWE: CWE-327, Test: B324)
+2025-11-15 13:58:53,419 - src.research.web_researcher - INFO - Researching vulnerability 2/5
+2025-11-15 13:58:53,420 - src.research.web_researcher - INFO - Researching REQUEST_WITH_NO_CERT_VALIDATION (CWE: CWE-295, Test: B501)
+2025-11-15 13:58:55,380 - src.research.web_researcher - INFO - Researching vulnerability 3/5
+2025-11-15 13:58:55,380 - src.research.web_researcher - INFO - Researching START_PROCESS_WITH_A_SHELL (CWE: CWE-78, Test: B605)
+2025-11-15 13:58:56,560 - src.research.web_researcher - INFO - Researching vulnerability 4/5
+2025-11-15 13:58:56,560 - src.research.web_researcher - INFO - Researching SHELL_INJECTION (CWE: CWE-78, Test: B602)
+2025-11-15 13:58:57,415 - src.research.web_researcher - INFO - Researching vulnerability 5/5
+2025-11-15 13:58:57,416 - src.research.web_researcher - INFO - Researching EVAL (CWE: CWE-95, Test: B307)
+2025-11-15 13:58:58,864 - src.research.web_researcher - INFO - Completed research for 5 vulnerabilities
+2025-11-15 13:58:58,867 - src.recommendations.recommendation_generator - INFO - Generating recommendation 1/25
+2025-11-15 13:59:09,373 - src.llm.client - INFO - LLM call #1 completed in 10.51s
+2025-11-15 13:59:09,378 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-1
+2025-11-15 13:59:09,379 - src.recommendations.recommendation_generator - INFO - Generating recommendation 2/25
+2025-11-15 13:59:19,424 - src.llm.client - INFO - LLM call #2 completed in 10.04s
+2025-11-15 13:59:19,425 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-2
+2025-11-15 13:59:19,425 - src.recommendations.recommendation_generator - INFO - Generating recommendation 3/25
+2025-11-15 13:59:26,899 - src.llm.client - INFO - LLM call #3 completed in 7.47s
+2025-11-15 13:59:26,900 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-3
+2025-11-15 13:59:26,900 - src.recommendations.recommendation_generator - INFO - Generating recommendation 4/25
+2025-11-15 13:59:33,202 - src.llm.client - INFO - LLM call #4 completed in 6.30s
+2025-11-15 13:59:33,204 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-4
+2025-11-15 13:59:33,204 - src.recommendations.recommendation_generator - INFO - Generating recommendation 5/25
+2025-11-15 13:59:39,833 - src.llm.client - INFO - LLM call #5 completed in 6.63s
+2025-11-15 13:59:39,833 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-5
+2025-11-15 13:59:39,833 - src.recommendations.recommendation_generator - INFO - Generating recommendation 6/25
+2025-11-15 13:59:44,805 - src.llm.client - INFO - LLM call #6 completed in 4.97s
+2025-11-15 13:59:44,805 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-6
+2025-11-15 13:59:44,805 - src.recommendations.recommendation_generator - INFO - Generating recommendation 7/25
+2025-11-15 13:59:53,318 - src.llm.client - INFO - LLM call #7 completed in 8.51s
+2025-11-15 13:59:53,320 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-7
+2025-11-15 13:59:53,320 - src.recommendations.recommendation_generator - INFO - Generating recommendation 8/25
+2025-11-15 14:00:05,772 - src.llm.client - INFO - LLM call #8 completed in 12.45s
+2025-11-15 14:00:05,775 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-1
+2025-11-15 14:00:05,776 - src.recommendations.recommendation_generator - INFO - Generating recommendation 9/25
+2025-11-15 14:00:10,962 - src.llm.client - INFO - LLM call #9 completed in 5.19s
+2025-11-15 14:00:10,963 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-2
+2025-11-15 14:00:10,963 - src.recommendations.recommendation_generator - INFO - Generating recommendation 10/25
+2025-11-15 14:00:17,870 - src.llm.client - INFO - LLM call #10 completed in 6.91s
+2025-11-15 14:00:17,871 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-3
+2025-11-15 14:00:17,871 - src.recommendations.recommendation_generator - INFO - Generating recommendation 11/25
+2025-11-15 14:00:25,125 - src.llm.client - INFO - LLM call #11 completed in 7.25s
+2025-11-15 14:00:25,126 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-4
+2025-11-15 14:00:25,126 - src.recommendations.recommendation_generator - INFO - Generating recommendation 12/25
+2025-11-15 14:00:30,644 - src.llm.client - INFO - LLM call #12 completed in 5.52s
+2025-11-15 14:00:30,644 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-5
+2025-11-15 14:00:30,645 - src.recommendations.recommendation_generator - INFO - Generating recommendation 13/25
+2025-11-15 14:00:37,758 - src.llm.client - INFO - LLM call #13 completed in 7.11s
+2025-11-15 14:00:37,760 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-6
+2025-11-15 14:00:37,760 - src.recommendations.recommendation_generator - INFO - Generating recommendation 14/25
+2025-11-15 14:00:47,906 - src.llm.client - ERROR - LLM generation failed: Invalid operation: The `response.text` quick accessor requires the response to contain a valid `Part`, but none were returned. The candidate's [finish_reason](https://ai.google.dev/api/generate-content#finishreason) is 2.
+2025-11-15 14:00:47,921 - src.llm.client - INFO - LLM call #14 completed in 10.16s
+2025-11-15 14:00:47,924 - src.recommendations.recommendation_generator - ERROR - Failed to generate recommendation: Invalid operation: The `response.text` quick accessor requires the response to contain a valid `Part`, but none were returned. The candidate's [finish_reason](https://ai.google.dev/api/generate-content#finishreason) is 2.
+2025-11-15 14:00:47,929 - src.recommendations.recommendation_generator - INFO - Generating recommendation 15/25
+2025-11-15 14:00:55,168 - src.llm.client - INFO - LLM call #15 completed in 7.24s
+2025-11-15 14:00:55,169 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-8
+2025-11-15 14:00:55,170 - src.recommendations.recommendation_generator - INFO - Generating recommendation 16/25
+2025-11-15 14:01:05,571 - src.llm.client - ERROR - LLM generation failed: Invalid operation: The `response.text` quick accessor requires the response to contain a valid `Part`, but none were returned. The candidate's [finish_reason](https://ai.google.dev/api/generate-content#finishreason) is 2.
+2025-11-15 14:01:05,579 - src.llm.client - INFO - LLM call #16 completed in 10.41s
+2025-11-15 14:01:05,580 - src.recommendations.recommendation_generator - ERROR - Failed to generate recommendation: Invalid operation: The `response.text` quick accessor requires the response to contain a valid `Part`, but none were returned. The candidate's [finish_reason](https://ai.google.dev/api/generate-content#finishreason) is 2.
+2025-11-15 14:01:05,585 - src.recommendations.recommendation_generator - INFO - Generating recommendation 17/25
+2025-11-15 14:01:15,951 - src.llm.client - ERROR - LLM generation failed: Invalid operation: The `response.text` quick accessor requires the response to contain a valid `Part`, but none were returned. The candidate's [finish_reason](https://ai.google.dev/api/generate-content#finishreason) is 2.
+2025-11-15 14:01:15,957 - src.llm.client - INFO - LLM call #17 completed in 10.37s
+2025-11-15 14:01:15,958 - src.recommendations.recommendation_generator - ERROR - Failed to generate recommendation: Invalid operation: The `response.text` quick accessor requires the response to contain a valid `Part`, but none were returned. The candidate's [finish_reason](https://ai.google.dev/api/generate-content#finishreason) is 2.
+2025-11-15 14:01:15,969 - src.recommendations.recommendation_generator - INFO - Generating recommendation 18/25
+2025-11-15 14:01:24,866 - src.llm.client - INFO - LLM call #18 completed in 8.90s
+2025-11-15 14:01:24,867 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-3
+2025-11-15 14:01:24,867 - src.recommendations.recommendation_generator - INFO - Generating recommendation 19/25
+2025-11-15 14:01:29,983 - src.llm.client - INFO - LLM call #19 completed in 5.12s
+2025-11-15 14:01:29,984 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-4
+2025-11-15 14:01:29,984 - src.recommendations.recommendation_generator - INFO - Generating recommendation 20/25
+2025-11-15 14:01:36,707 - src.llm.client - INFO - LLM call #20 completed in 6.72s
+2025-11-15 14:01:36,709 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-5
+2025-11-15 14:01:36,709 - src.recommendations.recommendation_generator - INFO - Generating recommendation 21/25
+2025-11-15 14:01:46,419 - src.llm.client - INFO - LLM call #21 completed in 9.71s
+2025-11-15 14:01:46,421 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-6
+2025-11-15 14:01:46,421 - src.recommendations.recommendation_generator - INFO - Generating recommendation 22/25
+2025-11-15 14:01:53,445 - src.llm.client - INFO - LLM call #22 completed in 7.02s
+2025-11-15 14:01:53,446 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-7
+2025-11-15 14:01:53,446 - src.recommendations.recommendation_generator - INFO - Generating recommendation 23/25
+2025-11-15 14:02:02,854 - src.llm.client - INFO - LLM call #23 completed in 9.41s
+2025-11-15 14:02:02,856 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-8
+2025-11-15 14:02:02,856 - src.recommendations.recommendation_generator - INFO - Generating recommendation 24/25
+2025-11-15 14:02:13,196 - src.llm.client - INFO - LLM call #24 completed in 10.34s
+2025-11-15 14:02:13,197 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-9
+2025-11-15 14:02:13,197 - src.recommendations.recommendation_generator - INFO - Generating recommendation 25/25
+2025-11-15 14:02:23,336 - src.llm.client - INFO - LLM call #25 completed in 10.14s
+2025-11-15 14:02:23,338 - src.recommendations.recommendation_generator - INFO - Generated recommendation for BANDIT-10
+2025-11-15 14:02:23,338 - src.recommendations.recommendation_generator - INFO - Generated 25 recommendations
+2025-11-15 14:02:23,363 - src.fixers.auto_fixer - INFO - Applying fixes for 13/25 recommendations
+2025-11-15 14:02:23,363 - src.fixers.auto_fixer - INFO - Processing 3 fix(es) for test_vulnerable_samples/auth.py
+2025-11-15 14:02:23,373 - src.fixers.auto_fixer - INFO - Successfully applied 1 fix(es) to test_vulnerable_samples/auth.py
+2025-11-15 14:02:23,373 - src.fixers.auto_fixer - INFO - Processing 6 fix(es) for test_vulnerable_samples/data_processor.py
+2025-11-15 14:02:23,375 - src.fixers.auto_fixer - INFO - Processing 4 fix(es) for test_vulnerable_samples/vulnerable_app.py
+2025-11-15 14:02:23,376 - src.fixers.auto_fixer - INFO - Successfully applied 1 fix(es) to test_vulnerable_samples/vulnerable_app.py
+2025-11-15 14:02:23,376 - src.fixers.auto_fixer - INFO - Fix application complete: 2 successful, 0 failed, 11 skipped
+2025-11-15 14:02:23,377 - src.agent - INFO - Apply Fixes - Setting state[fix_results]: {'total_recommendations': 25, 'attempted_fixes': 13, 'successful_fixes': 2, 'failed_fixes': 0, 'skipped_fixes': 11, 'files_modified': ['test_vulnerable_samples/auth.py', 'test_vulnerable_samples/vulnerable_app.py'], 'fix_details': [{'vulnerability_id': 'BANDIT-1', 'type': 'HASHLIB_NEW_INSECURE_FUNCTIONS', 'status': 'skipped', 'reason': 'Could not parse code change from recommendation', 'file': 'test_vulnerable_samples/auth.py'}, {'vulnerability_id': 'BANDIT-4', 'type': 'SQL_INJECTION', 'status': 'skipped', 'reason': 'Could not parse code change from recommendation', 'file': 'test_vulnerable_samples/auth.py'}, {'vulnerability_id': 'BANDIT-7', 'type': 'EVAL', 'status': 'applied', 'file': 'test_vulnerable_samples/auth.py'}, {'vulnerability_id': 'BANDIT-2', 'type': 'YAML_LOAD', 'status': 'skipped', 'reason': 'Could not parse code change from recommendation', 'file': 'test_vulnerable_samples/data_processor.py'}, {'vulnerability_id': 'BANDIT-3', 'type': 'PICKLE', 'status': 'skipped', 'reason': 'Could not parse code change from recommendation', 'file': 'test_vulnerable_samples/data_processor.py'}, {'vulnerability_id': 'BANDIT-4', 'type': 'REQUEST_WITH_NO_CERT_VALIDATION', 'status': 'skipped', 'reason': 'Original code not found in file (may have already been fixed)', 'file': 'test_vulnerable_samples/data_processor.py'}, {'vulnerability_id': 'BANDIT-5', 'type': 'REQUEST_WITHOUT_TIMEOUT', 'status': 'skipped', 'reason': 'Could not parse code change from recommendation', 'file': 'test_vulnerable_samples/data_processor.py'}, {'vulnerability_id': 'BANDIT-7', 'type': 'XML_BAD_ETREE', 'status': 'skipped', 'reason': 'Could not parse code change from recommendation', 'file': 'test_vulnerable_samples/data_processor.py'}, {'vulnerability_id': 'BANDIT-8', 'type': 'START_PROCESS_WITH_A_SHELL', 'status': 'skipped', 'reason': 'Original code not found in file (may have already been fixed)', 'file': 'test_vulnerable_samples/data_processor.py'}, {'vulnerability_id': 'BANDIT-5', 'type': 'SQL_INJECTION', 'status': 'applied', 'file': 'test_vulnerable_samples/vulnerable_app.py'}, {'vulnerability_id': 'BANDIT-6', 'type': 'SHELL_INJECTION', 'status': 'skipped', 'reason': 'Original code not found in file (may have already been fixed)', 'file': 'test_vulnerable_samples/vulnerable_app.py'}, {'vulnerability_id': 'BANDIT-8', 'type': 'PICKLE', 'status': 'skipped', 'reason': 'Could not parse code change from recommendation', 'file': 'test_vulnerable_samples/vulnerable_app.py'}, {'vulnerability_id': 'BANDIT-10', 'type': 'HARDCODED_TMP_DIRECTORY', 'status': 'skipped', 'reason': 'Could not parse code change from recommendation', 'file': 'test_vulnerable_samples/vulnerable_app.py'}]}
+2025-11-15 14:02:23,377 - src.agent - INFO - Apply Fixes - successful_fixes: 2
+2025-11-15 14:02:23,377 - src.agent - INFO - Apply Fixes - files_modified: ['test_vulnerable_samples/auth.py', 'test_vulnerable_samples/vulnerable_app.py']
+2025-11-15 14:02:23,378 - src.agent - INFO - PR Creation - successful_fixes: 2
+2025-11-15 14:02:23,378 - src.agent - INFO - PR Creation - auto_pr_enabled: True
+2025-11-15 14:02:23,378 - src.agent - INFO - PR Creation - files_modified: ['test_vulnerable_samples/auth.py', 'test_vulnerable_samples/vulnerable_app.py']
+2025-11-15 14:02:23,680 - src.fixers.pr_generator - INFO - Connected to repository: Tejas-Chakkarwar/devsecops-test
+2025-11-15 14:02:23,735 - src.fixers.pr_generator - INFO - Created branch: devsecops/security-fixes-20251115-140223
